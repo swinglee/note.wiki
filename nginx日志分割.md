@@ -14,6 +14,7 @@ kill -USR1 $(cat /usr/local/nginx/logs/nginx.pid)
 ###### USR1通常被用来通知应用程序重载配置文件；例如：向Nginx服务器发送一个USR1信号将导致以下步骤的发生：停止接受新的连接，等待当前连接停止，重新载入配置文件，重新打开日志文件，重启服务器，从而实现平滑的更改。
 ----
 # 2.设置定时任务
+配置crontab
 ```
 #每晚的0点做日志切割
 0 0 * * * root /usr/local/nginx/logs/cut_log.sh
